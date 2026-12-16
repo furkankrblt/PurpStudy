@@ -1,0 +1,526 @@
+* {
+    font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+    color: #F3F0FF;
+}
+
+#AppRoot, #PageStack {
+    background: #13111C;
+}
+
+QLabel {
+    background: transparent;
+}
+
+QToolTip {
+    background: #241E38;
+    color: #F3F0FF;
+    border: 1px solid #45366F;
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+#PageScroll {
+    background: transparent;
+    border: none;
+}
+
+#PageScroll > QWidget, #PageContainer {
+    background: transparent;
+}
+
+#PageTitle {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#PageSubtitle {
+    font-size: 14px;
+    color: #A799C9;
+}
+
+#SectionTitle {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+#SectionHint, #MutedText {
+    font-size: 13px;
+    color: #A799C9;
+}
+
+#DimText {
+    font-size: 12px;
+    color: #6F6492;
+}
+
+#Separator {
+    background: #2E2747;
+    border: none;
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 6px 2px 6px 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: #45366F;
+    border-radius: 3px;
+    min-height: 40px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #7C3AED;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+#Sidebar {
+    background: #16131F;
+    border: none;
+    border-right: 1px solid #2E2747;
+}
+
+#AppName {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+#AppTagline {
+    font-size: 12px;
+    color: #6F6492;
+}
+
+#SidebarSection {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6F6492;
+    padding-left: 14px;
+}
+
+#NavButton {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#NavIndicator {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #C084FC, stop:1 #7C3AED);
+    border-radius: 2px;
+}
+
+#SidebarFooter {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #2E2152, stop:1 #241E38);
+    border: 1px solid #45366F;
+    border-radius: 14px;
+}
+
+#FooterLabel {
+    font-size: 11px;
+    font-weight: 700;
+    color: #6F6492;
+}
+
+#FooterValue {
+    font-size: 17px;
+    font-weight: 700;
+    color: #C4B5FD;
+}
+
+#FooterHint {
+    font-size: 12px;
+    color: #A799C9;
+}
+#HeroGreeting {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+#HeroQuote {
+    font-size: 14px;
+    color: #A799C9;
+}
+
+#HeroGoalLabel {
+    font-size: 11px;
+    font-weight: 700;
+    color: #C4B5FD;
+}
+
+#HeroGoalValue {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+#HeroStatus {
+    font-size: 13px;
+    color: #A799C9;
+}
+
+#HeroPercent {
+    font-size: 13px;
+    font-weight: 700;
+    color: #C4B5FD;
+}
+
+#IconBadge {
+    background: rgba(124, 58, 237, 46);
+    border: 1px solid rgba(168, 85, 247, 60);
+    border-radius: 12px;
+}
+
+#StatTitle {
+    font-size: 13px;
+    font-weight: 600;
+    color: #A799C9;
+}
+
+#StatValue {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+#StatUnit {
+    font-size: 13px;
+    color: #6F6492;
+    padding-bottom: 5px;
+}
+
+#EntryAvatar, #SubjectAvatar {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #7C3AED, stop:1 #C084FC);
+    border-radius: 12px;
+    color: #F3F0FF;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#EntrySubject {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#EntryMeta {
+    font-size: 12px;
+    color: #6F6492;
+}
+
+#EntryCount {
+    font-size: 14px;
+    font-weight: 700;
+    color: #C4B5FD;
+}
+
+#SubjectName {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#SubjectTotal {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+#EmptyTitle {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#Badge {
+    background: rgba(168, 85, 247, 40);
+    color: #C4B5FD;
+    border: 1px solid #45366F;
+    border-radius: 9px;
+    padding: 2px 9px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+#PresetTitle {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+#PresetSubjects {
+    font-size: 12px;
+    color: #6F6492;
+}
+
+#DistributionName {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#DistributionValue {
+    font-size: 13px;
+    font-weight: 700;
+    color: #C4B5FD;
+}
+
+#PathLabel {
+    font-family: "Cascadia Code", "Consolas", monospace;
+    font-size: 12px;
+    color: #C4B5FD;
+    background: #1A1625;
+    border: 1px solid #2E2747;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+#GradientButton {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#GhostButton {
+    background: transparent;
+    color: #A799C9;
+    border: 1px solid #45366F;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#GhostButton:hover {
+    background: #2B2443;
+    color: #F3F0FF;
+    border-color: #A855F7;
+}
+
+#GhostButton:pressed {
+    background: #2E2747;
+}
+
+#SoftButton {
+    background: rgba(124, 58, 237, 40);
+    color: #C4B5FD;
+    border: 1px solid rgba(168, 85, 247, 70);
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#SoftButton:hover {
+    background: rgba(124, 58, 237, 95);
+    color: #F3F0FF;
+    border-color: #A855F7;
+}
+
+#SoftButton:pressed {
+    background: rgba(124, 58, 237, 130);
+}
+
+#IconButton, #CloseButton {
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+#IconButton:hover {
+    background: rgba(248, 113, 113, 36);
+}
+
+#CloseButton:hover {
+    background: #2B2443;
+}
+
+#DangerButton {
+    background: #F87171;
+    color: #F3F0FF;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#DangerButton:hover {
+    background: #FCA5A5;
+}
+
+#ChipButton {
+    background: #1A1625;
+    color: #A799C9;
+    border: 1px solid #2E2747;
+    border-radius: 13px;
+    padding: 5px 13px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#ChipButton:hover {
+    border-color: #A855F7;
+    color: #F3F0FF;
+    background: #2B2443;
+}
+
+#ChipButton:pressed {
+    background: #7C3AED;
+    color: #F3F0FF;
+}
+QLineEdit, QSpinBox, QDateEdit, QComboBox {
+    background: #1A1625;
+    border: 1px solid #2E2747;
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 14px;
+    color: #F3F0FF;
+    selection-background-color: #7C3AED;
+    selection-color: #F3F0FF;
+}
+
+QLineEdit:hover, QSpinBox:hover, QDateEdit:hover, QComboBox:hover {
+    border-color: #45366F;
+}
+
+QLineEdit:focus, QSpinBox:focus, QDateEdit:focus, QComboBox:focus, QComboBox:on {
+    border-color: #A855F7;
+}
+
+QComboBox::drop-down, QDateEdit::drop-down {
+    border: none;
+    width: 30px;
+}
+
+QComboBox::down-arrow, QDateEdit::down-arrow {
+    image: url(@icons/arrow-down.svg);
+    width: 14px;
+    height: 14px;
+}
+
+QComboBox QAbstractItemView {
+    background: #241E38;
+    border: 1px solid #45366F;
+    padding: 6px;
+    outline: none;
+    selection-background-color: #7C3AED;
+    selection-color: #F3F0FF;
+}
+
+QComboBox QAbstractItemView::item {
+    min-height: 32px;
+    padding: 0 10px;
+    border-radius: 6px;
+}
+
+QComboBox QAbstractItemView::item:hover {
+    background: #2B2443;
+}
+
+QCalendarWidget QWidget {
+    alternate-background-color: #1A1625;
+    background: #241E38;
+}
+
+QCalendarWidget #qt_calendar_navigationbar {
+    background: #241E38;
+    padding: 4px;
+}
+
+QCalendarWidget QToolButton {
+    color: #F3F0FF;
+    background: transparent;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+QCalendarWidget QToolButton:hover {
+    background: #2B2443;
+}
+
+QCalendarWidget QToolButton::menu-indicator {
+    image: none;
+}
+
+QCalendarWidget QAbstractItemView {
+    background: #241E38;
+    color: #F3F0FF;
+    selection-background-color: #7C3AED;
+    selection-color: #F3F0FF;
+    outline: none;
+}
+
+QCalendarWidget QAbstractItemView:disabled {
+    color: #6F6492;
+}
+
+QCalendarWidget QMenu {
+    background: #241E38;
+    border: 1px solid #45366F;
+}
+
+QCalendarWidget QSpinBox {
+    padding: 2px 6px;
+}
+
+QCheckBox {
+    spacing: 10px;
+    font-size: 13px;
+    color: #A799C9;
+}
+
+QCheckBox:hover {
+    color: #F3F0FF;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 6px;
+    border: 1px solid #45366F;
+    background: #1A1625;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #A855F7;
+}
+
+QCheckBox::indicator:checked {
+    background: #7C3AED;
+    border-color: #A855F7;
+    image: url(@icons/check-white.svg);
+}
+
+#FieldLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: #A799C9;
+}
+
+#ErrorText {
+    font-size: 12px;
+    color: #F87171;
+}
+#DialogPanel {
+    background: #1A1625;
+    border: 1px solid #45366F;
+    border-radius: 20px;
+}
+
+#DialogTitle {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#DialogMessage {
+    font-size: 14px;
+    color: #A799C9;
+}
+#Toast {
+    background: #241E38;
+    border: 1px solid #45366F;
+    border-radius: 14px;
+}
+
+#ToastText {
+    font-size: 13px;
+    font-weight: 600;
+}

@@ -1,0 +1,179 @@
+{
+  "app": {
+    "name": "PurpStudy",
+    "tagline": "Soru Takip"
+  },
+  "nav": {
+    "dashboard": "Ana Sayfa",
+    "subjects": "Derslerim",
+    "statistics": "İstatistikler",
+    "settings": "Ayarlar"
+  },
+  "sidebar": {
+    "menu": "MENÜ",
+    "exam_mode": "SINAV MODU",
+    "no_exam_mode": "Seçilmedi",
+    "daily_goal": "Günlük hedef: {goal} soru"
+  },
+  "theme": {
+    "section": "GÖRÜNÜM",
+    "dark": "Koyu",
+    "light": "Açık"
+  },
+  "greetings": {
+    "morning": "Günaydın 👋",
+    "day": "İyi günler 👋",
+    "evening": "İyi akşamlar 👋",
+    "night": "İyi geceler 👋"
+  },
+  "quotes": [
+    "Her çözdüğün soru, sınav gününe bir adım daha yaklaştırıyor.",
+    "Küçük ama düzenli adımlar, büyük sonuçlar doğurur.",
+    "Bugün yaptığın çalışma, yarınki özgüvenin olacak.",
+    "Yanlış yaptığın her soru, bir sonrakinde doğru yapacağın sorudur.",
+    "Disiplin, motivasyonun bittiği yerde başlar.",
+    "Hedefine odaklan, gerisi zamanla gelir.",
+    "Bugün dünden daha iyi olman yeterli.",
+    "Seri bozulmasın, bir test daha çöz!",
+    "Emek hiçbir zaman boşa gitmez.",
+    "Sınav bir maraton; tempoyu koru, pes etme."
+  ],
+  "dates": {
+    "today": "Bugün",
+    "yesterday": "Dün",
+    "day_month": "{day} {month}",
+    "day_month_year": "{day} {month} {year}",
+    "months": [
+      "Ocak",
+      "Şubat",
+      "Mart",
+      "Nisan",
+      "Mayıs",
+      "Haziran",
+      "Temmuz",
+      "Ağustos",
+      "Eylül",
+      "Ekim",
+      "Kasım",
+      "Aralık"
+    ],
+    "days_short": [
+      "Pzt",
+      "Sal",
+      "Çar",
+      "Per",
+      "Cum",
+      "Cmt",
+      "Paz"
+    ]
+  },
+  "dashboard": {
+    "title": "Ana Sayfa",
+    "subtitle": "Bugünkü çalışmana genel bakış",
+    "add_question": "Soru Ekle",
+    "goal_label": "GÜNLÜK HEDEF",
+    "goal_progress": "{done} / {goal} Soru",
+    "goal_remaining": "Hedefe {remaining} soru kaldı",
+    "goal_done": "Bugünkü hedef tamamlandı, harika gidiyorsun! 🎉",
+    "today": "Bugün Çözülen",
+    "week": "Bu Hafta",
+    "total": "Toplam Soru",
+    "streak": "Günlük Seri",
+    "unit_questions": "soru",
+    "unit_days": "gün",
+    "recent": "Son Kayıtlar",
+    "recent_empty": "Henüz kayıt yok. İlk sorularını ekleyerek başla!"
+  },
+  "entry": {
+    "questions": "+{count} soru",
+    "breakdown": "D {correct} · Y {wrong} · B {blank}",
+    "delete_tooltip": "Kaydı sil",
+    "delete_title": "Kaydı Sil",
+    "delete_message": "{subject} dersine ait {count} soruluk kayıt silinsin mi?"
+  },
+  "subjects": {
+    "title": "Derslerim",
+    "subtitle": "Ders ders çözdüğün soruları takip et",
+    "new": "Yeni Ders",
+    "add_question": "Soru Ekle",
+    "total_unit": "soru çözüldü",
+    "share": "Tüm soruların %{percent} kadarı",
+    "empty_title": "Henüz ders eklemedin",
+    "empty_hint": "Ayarlar'dan sınav modunu seçerek ders setini tek tıkla yükleyebilir ya da kendi dersini ekleyebilirsin.",
+    "go_settings": "Ders Setini Seç",
+    "delete_tooltip": "Dersi sil",
+    "delete_title": "Dersi Sil",
+    "delete_message": "\"{name}\" dersi ve bu derse ait tüm kayıtlar silinecek. Bu işlem geri alınamaz.",
+    "new_title": "Yeni Ders",
+    "new_label": "Ders adı",
+    "new_placeholder": "Örn. Paragraf, Problemler, Geometri"
+  },
+  "statistics": {
+    "title": "İstatistikler",
+    "subtitle": "Çalışmanın son durumu",
+    "last7": "Son 7 Gün",
+    "average": "Günlük Ortalama",
+    "accuracy": "Doğruluk Oranı",
+    "accuracy_unit": "doğru",
+    "no_value": "—",
+    "chart_title": "Son 7 Günün Soru Grafiği",
+    "chart_hint": "Günlere göre çözülen soru sayısı",
+    "distribution_title": "Ders Bazlı Dağılım",
+    "distribution_hint": "Hangi dersten ne kadar soru çözdün",
+    "distribution_empty": "Henüz soru eklenmedi. Soru ekledikçe dağılım burada görünecek.",
+    "percent": "%{value}"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "subtitle": "Uygulamayı kendine göre düzenle",
+    "exam_title": "Sınav Modu",
+    "exam_hint": "Ders setini tek tıkla yükle. Mevcut derslerin ve kayıtların korunur.",
+    "load": "Yükle",
+    "active": "AKTİF",
+    "subject_count": "{count} ders",
+    "goal_title": "Günlük Soru Hedefi",
+    "goal_hint": "Her gün çözmeyi hedeflediğin soru sayısı",
+    "save": "Kaydet",
+    "data_title": "Veriler",
+    "data_hint": "Tüm verilerin yalnızca bu bilgisayarda, şu dosyada saklanır:"
+  },
+  "presets": {
+    "lgs": {
+      "title": "LGS",
+      "description": "Ortaokul 8. sınıf"
+    },
+    "tyt": {
+      "title": "YKS · TYT",
+      "description": "Temel Yeterlilik Testi"
+    },
+    "ayt": {
+      "title": "YKS · AYT",
+      "description": "Alan Yeterlilik Testi"
+    }
+  },
+  "dialog": {
+    "cancel": "Vazgeç",
+    "save": "Kaydet",
+    "delete": "Sil",
+    "add_entry_title": "Soru Ekle",
+    "subject": "Ders",
+    "count": "Soru sayısı",
+    "date": "Tarih",
+    "details": "Doğru / yanlış / boş sayısını da gir",
+    "correct": "Doğru",
+    "wrong": "Yanlış",
+    "blank": "Boş",
+    "sum_error": "Doğru, yanlış ve boş toplamı soru sayısını geçemez."
+  },
+  "toast": {
+    "entry_added": "{subject} · {count} soru eklendi",
+    "entry_deleted": "Kayıt silindi",
+    "subject_added": "\"{name}\" dersi eklendi",
+    "subject_exists": "Bu isimde bir ders zaten var",
+    "subject_deleted": "\"{name}\" dersi silindi",
+    "preset_loaded": "{title} ders seti yüklendi · {count} yeni ders",
+    "preset_unchanged": "{title} modu seçildi, dersler zaten ekli",
+    "goal_saved": "Günlük hedef {goal} soru olarak kaydedildi",
+    "no_subjects": "Önce bir ders seti yükle ya da ders ekle"
+  }
+}

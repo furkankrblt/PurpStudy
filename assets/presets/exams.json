@@ -1,0 +1,16 @@
+{
+  "presets": [
+    {
+      "key": "lgs",
+      "subjects": ["Türkçe", "Matematik", "Fen Bilimleri", "T.C. İnkılap Tarihi", "Din Kültürü", "İngilizce"]
+    },
+    {
+      "key": "tyt",
+      "subjects": ["Türkçe", "Matematik", "Geometri", "Fizik", "Kimya", "Biyoloji", "Tarih", "Coğrafya", "Felsefe", "Din Kültürü"]
+    },
+    {
+      "key": "ayt",
+      "subjects": ["AYT Matematik", "AYT Geometri", "AYT Fizik", "AYT Kimya", "AYT Biyoloji", "Edebiyat", "AYT Tarih", "AYT Coğrafya", "Felsefe Grubu"]
+    }
+  ]
+}
